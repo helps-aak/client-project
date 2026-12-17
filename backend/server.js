@@ -12,7 +12,7 @@ dotenv.config();
 const app = express();
 
 const allowedOrigins = [
-  // "https://express-logistc-yx6x.vercel.app",
+  "https://client-project-sigma-neon.vercel.app/",
   // "https://www.valmo.info",
   "http://localhost:5173"
 ];
