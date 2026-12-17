@@ -108,7 +108,7 @@ export default function StatusDashboard() {
         showConfirmButton: false,
       });
     } catch (error) {
-      Swal.fire("Error", "Unable to copy details", "error");
+      Swal.fire("Error", "Unable to copy details", error);
     }
   };
 
