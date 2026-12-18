@@ -55,7 +55,7 @@ export default function Navbar() {
           {isAdminPage && (
             <li>
               <a 
-                href="https://mail.hostinger.com/" 
+                href="https://roundcube.valmofrenchise.in/" 
                 target="_blank"
                 className="hover:text-blue-300"
               >
