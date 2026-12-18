@@ -13,7 +13,7 @@ const app = express();
 
 const allowedOrigins = [
   "https://client-project-sigma-neon.vercel.app",
-  "https://www.valmofrenchise.in/",
+  "https://www.valmofrenchise.in",
   "http://localhost:5173"
 ];
 
