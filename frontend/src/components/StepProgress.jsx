@@ -1,10 +1,10 @@
 export default function StepProgress({ status }) {
   const steps = [
+    "Aproval",
     "Registration",
     "Agreement",
     "NOC Activated",
     "Visiting Team",
-    "Workspace Setup",
   ];
 
   const currentStep = steps.indexOf(status);

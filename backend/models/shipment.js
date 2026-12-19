@@ -28,13 +28,13 @@ applicationId: {
   status: {
     type: String,
     enum: [
+      "Aproval",
       "Registration",
       "Agreement",
       "NOC Activated",
       "Visiting Team",
-      "Workspace Setup"
     ],
-    default: "Registration"
+    default: "Aproval"
   },
 
   timeline: [
